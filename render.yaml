@@ -1,0 +1,55 @@
+# Render Blueprint for the API (Dashboard → New → Blueprint, pick this repo).
+# The storefront goes on Vercel or Netlify (see docs/DEPLOYMENT.md). Values marked sync:false are
+# entered in the Render dashboard and never committed.
+services:
+  - type: web
+    name: brightnest-api
+    runtime: node
+    rootDir: server
+    region: singapore # closest Render region to India
+    plan: starter # free instances sleep after inactivity — not suitable for a live store
+    buildCommand: npm ci --omit=dev
+    startCommand: node src/server.js
+    healthCheckPath: /health/ready
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CLIENT_URL
+        sync: false # e.g. https://brightnest.in,https://www.brightnest.in
+      - key: STORE_URL
+        sync: false # e.g. https://brightnest.in
+      - key: API_PUBLIC_URL
+        sync: false # e.g. https://api.brightnest.in
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: TRUST_PROXY
+        value: "2" # Vercel/Netlify proxy + Render's proxy; see docs/DEPLOYMENT.md
+      - key: STORAGE_DRIVER
+        value: gridfs # images in MongoDB; no disk needed
+      - key: RAZORPAY_KEY_ID
+        sync: false
+      - key: RAZORPAY_KEY_SECRET
+        sync: false
+      - key: RAZORPAY_WEBHOOK_SECRET
+        sync: false
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_PORT
+        value: "587"
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: EMAIL_FROM
+        sync: false
+      - key: ALERT_WEBHOOK_URL
+        sync: false
+      - key: LOG_LEVEL
+        value: info

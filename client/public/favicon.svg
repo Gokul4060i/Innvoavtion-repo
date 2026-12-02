@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#111111"/>
+  <svg x="8.96" y="8.96" width="46.08" height="46.08" viewBox="0 0 100 100"><defs>
+    <clipPath id="ow-m"><polygon points="0,0 50,0 100,50 100,100 50,100 0,50"/></clipPath>
+    <clipPath id="ow-tr"><polygon points="55,0 100,0 100,45"/></clipPath>
+    <clipPath id="ow-bl"><polygon points="0,55 0,100 45,100"/></clipPath>
+  </defs>
+  <path d="M28 6H72A22 22 0 0 1 94 28V72A22 22 0 0 1 72 94H28A22 22 0 0 1 6 72V28A22 22 0 0 1 28 6Z M32 22A10 10 0 0 0 22 32V68A10 10 0 0 0 32 78H68A10 10 0 0 0 78 68V32A10 10 0 0 0 68 22Z" fill="#ffffff" fill-rule="evenodd" clip-path="url(#ow-m)"/>
+  <path d="M24 4H80A16 16 0 0 1 96 20V76A16 16 0 0 1 80 92H24A16 16 0 0 1 8 76V20A16 16 0 0 1 24 4Z M32 22A10 10 0 0 0 22 32V68A10 10 0 0 0 32 78H68A10 10 0 0 0 78 68V32A10 10 0 0 0 68 22Z" fill="#d4af37" fill-rule="evenodd" clip-path="url(#ow-tr)" transform="translate(2 -2)"/>
+  <path d="M24 4H80A16 16 0 0 1 96 20V76A16 16 0 0 1 80 92H24A16 16 0 0 1 8 76V20A16 16 0 0 1 24 4Z M32 22A10 10 0 0 0 22 32V68A10 10 0 0 0 32 78H68A10 10 0 0 0 78 68V32A10 10 0 0 0 68 22Z" fill="#d4af37" fill-rule="evenodd" clip-path="url(#ow-bl)" transform="translate(-2 2)"/></svg>
+</svg>

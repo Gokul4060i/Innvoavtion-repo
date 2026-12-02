@@ -1,0 +1,893 @@
+{
+  "categories": [
+    {
+      "key": "cat-cloths",
+      "slug": "cleaning-cloths",
+      "name": "Cleaning Cloths",
+      "description": "Reusable microfibre and cellulose cloths for every surface.",
+      "tone": "sage",
+      "sortOrder": 1,
+      "active": true
+    },
+    {
+      "key": "cat-kitchen",
+      "slug": "kitchen-care",
+      "name": "Kitchen Care",
+      "description": "Sponge cloths, dish brushes and grease-cutting essentials.",
+      "tone": "sand",
+      "sortOrder": 2,
+      "active": true
+    },
+    {
+      "key": "cat-bathroom",
+      "slug": "bathroom-care",
+      "name": "Bathroom Care",
+      "description": "Tile, glass and fixture care without the harsh fumes.",
+      "tone": "slate",
+      "sortOrder": 3,
+      "active": true
+    },
+    {
+      "key": "cat-tools",
+      "slug": "brushes-and-tools",
+      "name": "Brushes & Tools",
+      "description": "Long-lasting brushes, mop pads and storage.",
+      "tone": "clay",
+      "sortOrder": 4,
+      "active": true
+    },
+    {
+      "key": "cat-refills",
+      "slug": "refills",
+      "name": "Refills & Concentrates",
+      "description": "Plant-based concentrates that cut plastic waste.",
+      "tone": "sage",
+      "sortOrder": 5,
+      "active": true
+    }
+  ],
+  "products": [
+    {
+      "key": "p-everyday-bundle",
+      "name": "Everyday Microfibre Cloth Bundle",
+      "slug": "everyday-microfibre-cloth-bundle",
+      "categoryKey": "cat-cloths",
+      "shortDescription": "Our flagship set — soft, absorbent, machine-washable cloths that replace hundreds of paper towels.",
+      "description": "Woven from dense 350 GSM split-fibre microfibre, each cloth lifts dust, grease and fingerprints with just water. Colour-coded so kitchen cloths stay in the kitchen and bathroom cloths stay in the bathroom. Rated for 300+ washes.",
+      "tone": "sage",
+      "featured": true,
+      "isNew": false,
+      "status": "active",
+      "tags": [
+        "bestseller",
+        "reusable",
+        "all-purpose"
+      ],
+      "highlights": [
+        "Replaces up to 2,000 paper towels",
+        "Colour-coded for each room",
+        "Machine-washable up to 60°C",
+        "Lint-free on glass and steel"
+      ],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "80% polyester, 20% polyamide microfibre"
+        },
+        {
+          "label": "Weight",
+          "value": "350 GSM"
+        },
+        {
+          "label": "Cloth size",
+          "value": "35 × 35 cm"
+        },
+        {
+          "label": "Wash rating",
+          "value": "300+ washes"
+        },
+        {
+          "label": "Care",
+          "value": "Machine wash ≤ 60°C, no fabric softener"
+        }
+      ],
+      "sku": "BN-EMB",
+      "variants": [
+        {
+          "sku": "BN-EMB-6-MIX",
+          "options": {
+            "Pack size": "6 cloths",
+            "Colour": "Mixed"
+          },
+          "price": 499,
+          "compareAtPrice": 599,
+          "stock": 72
+        },
+        {
+          "sku": "BN-EMB-6-SAG",
+          "options": {
+            "Pack size": "6 cloths",
+            "Colour": "Sage"
+          },
+          "price": 499,
+          "compareAtPrice": 599,
+          "stock": 86
+        },
+        {
+          "sku": "BN-EMB-6-SAN",
+          "options": {
+            "Pack size": "6 cloths",
+            "Colour": "Sand"
+          },
+          "price": 499,
+          "compareAtPrice": 599,
+          "stock": 15
+        },
+        {
+          "sku": "BN-EMB-12-MIX",
+          "options": {
+            "Pack size": "12 cloths",
+            "Colour": "Mixed"
+          },
+          "price": 899,
+          "compareAtPrice": 1099,
+          "stock": 80
+        },
+        {
+          "sku": "BN-EMB-12-SAG",
+          "options": {
+            "Pack size": "12 cloths",
+            "Colour": "Sage"
+          },
+          "price": 899,
+          "compareAtPrice": 1099,
+          "stock": 104
+        },
+        {
+          "sku": "BN-EMB-12-SAN",
+          "options": {
+            "Pack size": "12 cloths",
+            "Colour": "Sand"
+          },
+          "price": 899,
+          "compareAtPrice": 1099,
+          "stock": 52
+        },
+        {
+          "sku": "BN-EMB-24-MIX",
+          "options": {
+            "Pack size": "24 cloths",
+            "Colour": "Mixed"
+          },
+          "price": 1599,
+          "compareAtPrice": 1999,
+          "stock": 98
+        },
+        {
+          "sku": "BN-EMB-24-SAG",
+          "options": {
+            "Pack size": "24 cloths",
+            "Colour": "Sage"
+          },
+          "price": 1599,
+          "compareAtPrice": 1999,
+          "stock": 128
+        },
+        {
+          "sku": "BN-EMB-24-SAN",
+          "options": {
+            "Pack size": "24 cloths",
+            "Colour": "Sand"
+          },
+          "price": 1599,
+          "compareAtPrice": 1999,
+          "stock": 126
+        }
+      ]
+    },
+    {
+      "key": "p-glass-cloths",
+      "name": "Lint-Free Glass & Mirror Cloths",
+      "slug": "lint-free-glass-and-mirror-cloths",
+      "categoryKey": "cat-cloths",
+      "shortDescription": "Tight-weave cloths for streak-free windows, mirrors and screens.",
+      "description": "A flat, tight weave that polishes rather than scrubs. Use damp to clean, dry to buff — no spray needed for most smudges.",
+      "tone": "slate",
+      "featured": true,
+      "isNew": true,
+      "status": "active",
+      "tags": [
+        "glass",
+        "streak-free"
+      ],
+      "highlights": [
+        "Streak-free with water only",
+        "Safe on screens and spectacles",
+        "Fast-drying"
+      ],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "Ultra-fine suede-weave microfibre"
+        },
+        {
+          "label": "Cloth size",
+          "value": "40 × 40 cm"
+        },
+        {
+          "label": "Pack",
+          "value": "4 cloths"
+        }
+      ],
+      "sku": "BN-GLS",
+      "variants": [
+        {
+          "sku": "BN-GLS-4",
+          "options": {
+            "Pack size": "4 cloths"
+          },
+          "price": 349,
+          "compareAtPrice": null,
+          "stock": 135
+        },
+        {
+          "sku": "BN-GLS-8",
+          "options": {
+            "Pack size": "8 cloths"
+          },
+          "price": 649,
+          "compareAtPrice": 699,
+          "stock": 55
+        }
+      ]
+    },
+    {
+      "key": "p-sponge-cloths",
+      "name": "Compostable Sponge Cloths",
+      "slug": "compostable-sponge-cloths",
+      "categoryKey": "cat-kitchen",
+      "shortDescription": "Cellulose and cotton cloths that absorb 15× their weight, then go in the compost.",
+      "description": "Stiff when dry, soft when wet. Wipes counters, soaks up spills and dries quickly to stay fresh. When it wears out, cut it up and compost it.",
+      "tone": "sand",
+      "featured": true,
+      "isNew": false,
+      "status": "active",
+      "tags": [
+        "compostable",
+        "kitchen"
+      ],
+      "highlights": [
+        "Absorbs 15× its weight",
+        "Home compostable",
+        "Dishwasher-safe for sanitising"
+      ],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "70% cellulose, 30% cotton"
+        },
+        {
+          "label": "Cloth size",
+          "value": "20 × 17 cm"
+        },
+        {
+          "label": "Lifespan",
+          "value": "Approx. 6–9 months each"
+        }
+      ],
+      "sku": "BN-SPC",
+      "variants": [
+        {
+          "sku": "BN-SPC-5-SAN",
+          "options": {
+            "Pack size": "5 cloths",
+            "Colour": "Sand"
+          },
+          "price": 299,
+          "compareAtPrice": null,
+          "stock": 61
+        },
+        {
+          "sku": "BN-SPC-5-CLA",
+          "options": {
+            "Pack size": "5 cloths",
+            "Colour": "Clay"
+          },
+          "price": 299,
+          "compareAtPrice": null,
+          "stock": 81
+        },
+        {
+          "sku": "BN-SPC-10-SAN",
+          "options": {
+            "Pack size": "10 cloths",
+            "Colour": "Sand"
+          },
+          "price": 549,
+          "compareAtPrice": null,
+          "stock": 124
+        },
+        {
+          "sku": "BN-SPC-10-CLA",
+          "options": {
+            "Pack size": "10 cloths",
+            "Colour": "Clay"
+          },
+          "price": 549,
+          "compareAtPrice": null,
+          "stock": 123
+        }
+      ]
+    },
+    {
+      "key": "p-floor-pads",
+      "name": "Heavy-Duty Floor Mop Pads",
+      "slug": "heavy-duty-floor-mop-pads",
+      "categoryKey": "cat-tools",
+      "shortDescription": "Thick looped pads that fit most flat mops and trap grit on tile and stone.",
+      "description": "Looped chenille microfibre grabs hair and grit instead of pushing it around. Hook-and-loop backing fits standard 40 cm flat mops.",
+      "tone": "slate",
+      "featured": false,
+      "isNew": false,
+      "status": "active",
+      "tags": [
+        "floors"
+      ],
+      "highlights": [
+        "Fits standard 40 cm flat mops",
+        "Wet or dry use",
+        "200+ washes"
+      ],
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "Chenille microfibre"
+        },
+        {
+          "label": "Size",
+          "value": "42 × 14 cm"
+        },
+        {
+          "label": "Backing",
+          "value": "Hook-and-loop"
+        }
+      ],
+      "sku": "BN-MOP",
+      "variants": [
+        {
+          "sku": "BN-MOP-2",
+          "options": {
+            "Pack size": "2 pads"
+          },
+          "price": 449,
+          "compareAtPrice": null,
+          "stock": 1
+        },
+        {
+          "sku": "BN-MOP-4",
+          "options": {
+            "Pack size": "4 pads"
+          },
+          "price": 799,
+          "compareAtPrice": 899,
+          "stock": 79
+        }
+      ]
+    },
+    {
+      "key": "p-dish-brush",
+      "name": "Beechwood Dish Brush",
+      "slug": "beechwood-dish-brush",
+      "categoryKey": "cat-kitchen",
+      "shortDescription": "FSC beechwood handle with a replaceable plant-fibre head.",
+      "description": "Sturdy plant-fibre bristles handle pans and plates; the head twists off for replacement so the handle lasts for years.",
+      "tone": "clay",
+      "featured": false,
+      "isNew": false,
+      "status": "active",
+      "tags": [
+        "kitchen",
+        "plastic-free"
+      ],
+      "highlights": [
+        "Replaceable head",
+        "FSC-certified beechwood",
+        "Plastic-free"
+      ],
+      "specifications": [
+        {
+          "label": "Handle",
+          "value": "FSC beechwood, oiled"
+        },
+        {
+          "label": "Bristles",
+          "value": "Tampico plant fibre"
+        },
+        {
+          "label": "Length",
+          "value": "23 cm"
+        }
+      ],
+      "sku": "BN-DBR",
+      "variants": [
+        {
+          "sku": "BN-DBR-0",
+          "options": {
+            "Pack size": "Brush"
+          },
+          "price": 399,
+          "compareAtPrice": null,
+          "stock": 16
+        },
+        {
+          "sku": "BN-DBR-2",
+          "options": {
+            "Pack size": "Brush + 2 heads"
+          },
+          "price": 599,
+          "compareAtPrice": 699,
+          "stock": 129
+        }
+      ]
+    },
+    {
+      "key": "p-tile-brush",
+      "name": "Tile & Grout Brush",
+      "slug": "bathroom-tile-and-grout-brush",
+      "categoryKey": "cat-bathroom",
+      "shortDescription": "Angled stiff bristles for grout lines, corners and tap bases.",
+      "description": "A compact angled head reaches into grout lines and the gap behind taps. Bristles stay firm in hot water.",
+      "tone": "slate",
+      "featured": false,
+      "isNew": true,
+      "status": "active",
+      "tags": [
+        "bathroom"
+      ],
+      "highlights": [
+        "Angled for corners",
+        "Stays stiff in hot water",
+        "Hanging loop"
+      ],
+      "specifications": [
+        {
+          "label": "Bristles",
+          "value": "Recycled PET"
+        },
+        {
+          "label": "Handle",
+          "value": "Bamboo"
+        }
+      ],
+      "sku": "BN-TGB",
+      "variants": [
+        {
+          "sku": "BN-TGB-0",
+          "options": {
+            "Pack size": "Single"
+          },
+          "price": 279,
+          "compareAtPrice": null,
+          "stock": 39
+        }
+      ]
+    },
+    {
+      "key": "p-concentrate",
+      "name": "All-Purpose Concentrate Refill",
+      "slug": "plant-based-all-purpose-concentrate",
+      "categoryKey": "cat-refills",
+      "shortDescription": "One 100 ml bottle makes 2 litres of plant-based surface cleaner.",
+      "description": "Dilute 50 ml in 1 litre of water in any spray bottle. Lightly scented with lemongrass oil; free from dyes and phosphates.",
+      "tone": "sage",
+      "featured": true,
+      "isNew": false,
+      "status": "active",
+      "tags": [
+        "refill",
+        "plant-based"
+      ],
+      "highlights": [
+        "Makes 2 litres",
+        "Lemongrass scent",
+        "Biodegradable surfactants"
+      ],
+      "specifications": [
+        {
+          "label": "Volume",
+          "value": "100 ml concentrate"
+        },
+        {
+          "label": "Dilution",
+          "value": "1 : 20"
+        },
+        {
+          "label": "Scent",
+          "value": "Lemongrass"
+        }
+      ],
+      "sku": "BN-APC",
+      "variants": [
+        {
+          "sku": "BN-APC-1",
+          "options": {
+            "Pack size": "1 bottle"
+          },
+          "price": 249,
+          "compareAtPrice": null,
+          "stock": 117
+        },
+        {
+          "sku": "BN-APC-3",
+          "options": {
+            "Pack size": "3 bottles"
+          },
+          "price": 649,
+          "compareAtPrice": 747,
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "key": "p-steel-cloth",
+      "name": "Stainless Steel Polishing Cloth",
+      "slug": "stainless-steel-polishing-cloth",
+      "categoryKey": "cat-cloths",
+      "shortDescription": "Buffs fingerprints off fridges, kettles and sinks in one pass.",
+      "description": "A dual-sided cloth: a waffle side to lift grime, a smooth side to polish along the grain.",
+      "tone": "slate",
+      "featured": false,
+      "isNew": false,
+      "status": "active",
+      "tags": [
+        "steel"
+      ],
+      "highlights": [
+        "Dual-sided",
+        "No polish needed",
+        "Machine-washable"
+      ],
+      "specifications": [
+        {
+          "label": "Size",
+          "value": "30 × 30 cm"
+        },
+        {
+          "label": "Pack",
+          "value": "2 cloths"
+        }
+      ],
+      "sku": "BN-SSC",
+      "variants": [
+        {
+          "sku": "BN-SSC-2",
+          "options": {
+            "Pack size": "2 cloths"
+          },
+          "price": 299,
+          "compareAtPrice": null,
+          "stock": 42
+        }
+      ]
+    },
+    {
+      "key": "p-bottle-brush",
+      "name": "Bamboo Bottle Brush Set",
+      "slug": "bamboo-bottle-brush-set",
+      "categoryKey": "cat-kitchen",
+      "shortDescription": "Three sizes for bottles, flasks and straws.",
+      "description": "A long brush for bottles, a slim one for flasks and a tiny one for straws and spouts.",
+      "tone": "sand",
+      "featured": false,
+      "isNew": false,
+      "status": "active",
+      "tags": [
+        "kitchen"
+      ],
+      "highlights": [
+        "3 brush sizes",
+        "Bamboo handles"
+      ],
+      "specifications": [
+        {
+          "label": "Pieces",
+          "value": "3"
+        }
+      ],
+      "sku": "BN-BBS",
+      "variants": [
+        {
+          "sku": "BN-BBS-3",
+          "options": {
+            "Pack size": "Set of 3"
+          },
+          "price": 349,
+          "compareAtPrice": 399,
+          "stock": 28
+        }
+      ]
+    },
+    {
+      "key": "p-wash-bags",
+      "name": "Cloth Wash Bags",
+      "slug": "laundry-mesh-wash-bags",
+      "categoryKey": "cat-tools",
+      "shortDescription": "Fine-mesh bags that keep microfibre separate in the wash.",
+      "description": "Wash cleaning cloths separately from towels so they keep their grip. Fine mesh also catches loose fibres.",
+      "tone": "clay",
+      "featured": false,
+      "isNew": false,
+      "status": "active",
+      "tags": [
+        "laundry",
+        "care"
+      ],
+      "highlights": [
+        "Fine mesh",
+        "Zip closure"
+      ],
+      "specifications": [
+        {
+          "label": "Pack",
+          "value": "2 bags (40 × 50 cm)"
+        }
+      ],
+      "sku": "BN-WSB",
+      "variants": [
+        {
+          "sku": "BN-WSB-2",
+          "options": {
+            "Pack size": "2 bags"
+          },
+          "price": 199,
+          "compareAtPrice": null,
+          "stock": 119
+        }
+      ]
+    },
+    {
+      "key": "p-caddy",
+      "name": "Cloth Storage Caddy",
+      "slug": "cloth-storage-caddy",
+      "categoryKey": "cat-tools",
+      "shortDescription": "A ventilated caddy with four colour-coded slots.",
+      "description": "Keeps clean cloths folded and dry under the sink. Removable dividers.",
+      "tone": "sand",
+      "featured": false,
+      "isNew": false,
+      "status": "active",
+      "tags": [
+        "storage"
+      ],
+      "highlights": [
+        "4 slots",
+        "Ventilated base"
+      ],
+      "specifications": [
+        {
+          "label": "Size",
+          "value": "30 × 18 × 14 cm"
+        }
+      ],
+      "sku": "BN-CAD",
+      "variants": [
+        {
+          "sku": "BN-CAD-0-SAN",
+          "options": {
+            "Pack size": "Caddy",
+            "Colour": "Sand"
+          },
+          "price": 699,
+          "compareAtPrice": null,
+          "stock": 70
+        },
+        {
+          "sku": "BN-CAD-0-SAG",
+          "options": {
+            "Pack size": "Caddy",
+            "Colour": "Sage"
+          },
+          "price": 699,
+          "compareAtPrice": null,
+          "stock": 62
+        }
+      ]
+    },
+    {
+      "key": "p-starter-kit",
+      "name": "Home Starter Kit",
+      "slug": "home-starter-kit",
+      "categoryKey": "cat-cloths",
+      "shortDescription": "12 microfibre cloths, 4 glass cloths, 5 sponge cloths and a concentrate.",
+      "description": "Everything a household needs to switch from disposable wipes and paper towels, bundled at a saving.",
+      "tone": "clay",
+      "featured": true,
+      "isNew": true,
+      "status": "active",
+      "tags": [
+        "bundle",
+        "gift"
+      ],
+      "highlights": [
+        "Saves ₹350 vs buying separately",
+        "Gift-ready box"
+      ],
+      "specifications": [
+        {
+          "label": "Contents",
+          "value": "12 microfibre, 4 glass, 5 sponge cloths, 1 concentrate"
+        },
+        {
+          "label": "Box",
+          "value": "Recycled kraft"
+        }
+      ],
+      "sku": "BN-KIT",
+      "variants": [
+        {
+          "sku": "BN-KIT-0",
+          "options": {
+            "Pack size": "Kit"
+          },
+          "price": 1399,
+          "compareAtPrice": 1749,
+          "stock": 93
+        }
+      ]
+    },
+    {
+      "key": "p-descaler",
+      "name": "Citric Descaler Sachets",
+      "slug": "citric-descaler-sachets",
+      "categoryKey": "cat-bathroom",
+      "shortDescription": "Lifts limescale from taps, kettles and showerheads.",
+      "description": "Food-grade citric acid in pre-measured sachets.",
+      "tone": "sage",
+      "featured": false,
+      "isNew": false,
+      "status": "draft",
+      "tags": [
+        "descaler"
+      ],
+      "highlights": [
+        "Food-grade",
+        "Pre-measured"
+      ],
+      "specifications": [
+        {
+          "label": "Pack",
+          "value": "6 × 25 g sachets"
+        }
+      ],
+      "sku": "BN-DSC",
+      "variants": [
+        {
+          "sku": "BN-DSC-6",
+          "options": {
+            "Pack size": "6 sachets"
+          },
+          "price": 229,
+          "compareAtPrice": null,
+          "stock": 128
+        }
+      ]
+    }
+  ],
+  "homeContent": {
+    "announcement": {
+      "enabled": true,
+      "text": "Free shipping on orders over ₹999"
+    },
+    "hero": {
+      "eyebrow": "Reusable home care",
+      "title": "One good cloth replaces a thousand paper towels.",
+      "subtitle": "Dense microfibre and compostable sponge cloths that clean with water, wash at 60°C and last for years.",
+      "ctaLabel": "Shop the bundle",
+      "ctaHref": "/products/everyday-microfibre-cloth-bundle",
+      "secondaryLabel": "Browse all",
+      "secondaryHref": "/shop"
+    },
+    "banners": [
+      {
+        "title": "Starter Kit — save ₹350",
+        "text": "Everything you need to switch, in one gift-ready box.",
+        "ctaLabel": "See the kit",
+        "href": "/products/home-starter-kit",
+        "tone": "clay",
+        "active": true
+      },
+      {
+        "title": "Refill, don’t rebuy",
+        "text": "One 100 ml concentrate makes two litres of surface spray.",
+        "ctaLabel": "Shop refills",
+        "href": "/shop?category=refills",
+        "tone": "sage",
+        "active": true
+      }
+    ],
+    "benefits": [
+      {
+        "icon": "Recycle",
+        "title": "Built to be reused",
+        "text": "Rated for 300+ washes."
+      },
+      {
+        "icon": "Droplets",
+        "title": "Clean with just water",
+        "text": "Microfibre lifts grime without sprays."
+      },
+      {
+        "icon": "Leaf",
+        "title": "Plastic-free packaging",
+        "text": "Kraft boxes and paper tape."
+      },
+      {
+        "icon": "Truck",
+        "title": "Ships in 1–2 days",
+        "text": "Free over ₹999 across India."
+      }
+    ],
+    "testimonials": [
+      {
+        "name": "Ananya I.",
+        "city": "Chennai",
+        "text": "We stopped buying kitchen roll entirely. The colour coding is the quiet genius here.",
+        "rating": 5
+      },
+      {
+        "name": "Joseph M.",
+        "city": "Kochi",
+        "text": "The glass cloths are the only thing that has ever left our sliding doors streak-free.",
+        "rating": 5
+      },
+      {
+        "name": "Pooja R.",
+        "city": "Hyderabad",
+        "text": "Packaging was lovely and plastic-free. The kit made a great housewarming gift.",
+        "rating": 4
+      }
+    ]
+  },
+  "coupons": [
+    {
+      "code": "WELCOME10",
+      "description": "10% off first order",
+      "type": "percent",
+      "value": 10,
+      "minOrder": 0,
+      "usageLimit": 1000,
+      "active": true,
+      "perCustomerLimit": 1
+    },
+    {
+      "code": "FREESHIP",
+      "description": "Free shipping on any order",
+      "type": "free_shipping",
+      "value": 0,
+      "minOrder": 299,
+      "usageLimit": 500,
+      "active": true,
+      "perCustomerLimit": 1
+    },
+    {
+      "code": "DIWALI250",
+      "description": "₹250 off orders above ₹1,500",
+      "type": "fixed",
+      "value": 250,
+      "minOrder": 1500,
+      "usageLimit": 300,
+      "active": false,
+      "perCustomerLimit": 1
+    },
+    {
+      "code": "BULK15",
+      "description": "15% off orders above ₹3,000",
+      "type": "percent",
+      "value": 15,
+      "minOrder": 3000,
+      "usageLimit": null,
+      "active": true,
+      "perCustomerLimit": null
+    }
+  ]
+}

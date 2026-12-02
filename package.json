@@ -1,0 +1,18 @@
+{
+  "name": "brightnest",
+  "private": true,
+  "type": "module",
+  "description": "Brightnest store: React website (client/), Expo mobile app (mobile/), shared code (packages/shared/) and Express API (server/)",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "install:all": "npm ci --prefix client && npm ci --prefix server && npm ci --prefix mobile",
+    "build": "npm run build --prefix client",
+    "vercel:config": "node client/scripts/hosting.mjs --vercel",
+    "test": "npm test --prefix packages/shared && npm test --prefix server && npm test --prefix mobile",
+    "lint": "npm run lint --prefix client && npx --prefix server eslint server/src server/tests && npm run lint --prefix mobile",
+    "smoke": "node scripts/smoke-test.mjs",
+    "test:e2e": "npm test --prefix e2e && npm run test:mobile --prefix e2e"
+  }
+}

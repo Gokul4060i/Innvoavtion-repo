@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 834 170" width="834" height="170">
+  
+  <g transform="translate(0 6)"><svg width="150" height="150" viewBox="0 0 100 100"><defs>
+    <clipPath id="ow-m"><polygon points="0,0 50,0 100,50 100,100 50,100 0,50"/></clipPath>
+    <clipPath id="ow-tr"><polygon points="55,0 100,0 100,45"/></clipPath>
+    <clipPath id="ow-bl"><polygon points="0,55 0,100 45,100"/></clipPath>
+  </defs>
+  <path d="M28 6H72A22 22 0 0 1 94 28V72A22 22 0 0 1 72 94H28A22 22 0 0 1 6 72V28A22 22 0 0 1 28 6Z M32 22A10 10 0 0 0 22 32V68A10 10 0 0 0 32 78H68A10 10 0 0 0 78 68V32A10 10 0 0 0 68 22Z" fill="#ffffff" fill-rule="evenodd" clip-path="url(#ow-m)"/>
+  <path d="M24 4H80A16 16 0 0 1 96 20V76A16 16 0 0 1 80 92H24A16 16 0 0 1 8 76V20A16 16 0 0 1 24 4Z M32 22A10 10 0 0 0 22 32V68A10 10 0 0 0 32 78H68A10 10 0 0 0 78 68V32A10 10 0 0 0 68 22Z" fill="#d4af37" fill-rule="evenodd" clip-path="url(#ow-tr)" transform="translate(2 -2)"/>
+  <path d="M24 4H80A16 16 0 0 1 96 20V76A16 16 0 0 1 80 92H24A16 16 0 0 1 8 76V20A16 16 0 0 1 24 4Z M32 22A10 10 0 0 0 22 32V68A10 10 0 0 0 32 78H68A10 10 0 0 0 78 68V32A10 10 0 0 0 68 22Z" fill="#d4af37" fill-rule="evenodd" clip-path="url(#ow-bl)" transform="translate(-2 2)"/></svg></g>
+  <rect x="184" y="12" width="3" height="146" fill="#ffffff"/>
+  <g transform="translate(220 18) scale(1.25)"><defs><clipPath id="ow-caps"><rect x="-4" y="0.5" width="491" height="71"/></clipPath></defs><g clip-path="url(#ow-caps)"><ellipse cx="37" cy="36" rx="31.5" ry="30" fill="none" stroke="#ffffff" stroke-width="11"/><polyline points="87.5,-6 109,72 129,14 149,72 170.5,-6" fill="none" stroke="#ffffff" stroke-width="11" stroke-linejoin="miter" stroke-miterlimit="10"/><polyline points="189.5,76 189.5,6 236.5,66 236.5,-10" fill="none" stroke="#ffffff" stroke-width="11" stroke-linejoin="miter" stroke-miterlimit="10"/><ellipse cx="292" cy="36" rx="31.5" ry="30" fill="none" stroke="#ffffff" stroke-width="11"/><path d="M347.5 66.5V6.5H372A15.5 15.5 0 0 1 372 37.5H347.5M370 37L397.5 72" fill="none" stroke="#ffffff" stroke-width="11" stroke-linejoin="miter" stroke-miterlimit="10"/><polyline points="409.7,72 447,4 466,39" fill="none" stroke="#ffffff" stroke-width="11" stroke-linejoin="miter" stroke-miterlimit="10"/>
+  <polygon points="452,66 467,42 482,66" fill="#d4af37"/></g></g>
+  <g font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="19" letter-spacing="5.5" fill="#ffffff">
+        <line x1="260" x2="332" y1="142" y2="142" stroke="#d4af37" stroke-width="3"/>
+        <text x="521.875" y="149" text-anchor="middle">WEAR YOUR IDENTITY.</text>
+        <line x1="711.75" x2="783.75" y1="142" y2="142" stroke="#d4af37" stroke-width="3"/>
+      </g>
+</svg>

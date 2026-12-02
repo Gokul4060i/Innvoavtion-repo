@@ -1,0 +1,66 @@
+{
+  "name": "brightnest-mobile",
+  "version": "0.1.0",
+  "main": "expo-router/entry",
+  "dependencies": {
+    "@expo/vector-icons": "^15.0.2",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-google-signin/google-signin": "^16.2.0",
+    "@reduxjs/toolkit": "^2.13.0",
+    "expo": "~58.0.21",
+    "expo-asset": "~58.0.19",
+    "expo-constants": "~58.0.14",
+    "expo-dev-client": "~58.0.17",
+    "expo-font": "~58.0.11",
+    "expo-image": "~58.0.18",
+    "expo-linking": "~58.0.15",
+    "expo-router": "~58.0.28",
+    "expo-secure-store": "~58.0.2",
+    "expo-status-bar": "~58.0.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-razorpay": "^3.0.0",
+    "react-native-safe-area-context": "~5.10.1",
+    "react-native-screens": "~4.30.0",
+    "react-native-web": "~0.21.4",
+    "react-redux": "^9.3.1",
+    "zod": "^4.6.7"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "test": "jest",
+    "lint": "eslint .",
+    "export:native": "expo export --platform android --platform ios --output-dir dist-native",
+    "export:web": "expo export --platform web --output-dir dist-web",
+    "doctor": "expo-doctor"
+  },
+  "private": true,
+  "devDependencies": {
+    "@testing-library/react-native": "^14.1.0",
+    "eslint": "^9.39.5",
+    "eslint-config-expo": "^58.0.4",
+    "jest": "^30.5.2",
+    "jest-expo": "^58.0.13"
+  },
+  "description": "Brightnest customer app for Android and iOS (Expo / React Native). Shares API, validation and formatting code with the website via packages/shared.",
+  "jest": {
+    "preset": "jest-expo",
+    "moduleNameMapper": {
+      "^@brightnest/shared$": "<rootDir>/../packages/shared/src/index.js"
+    },
+    "transformIgnorePatterns": [
+      "node_modules/(?!((jest-)?react-native|@react-native(-community)?)|expo(nent)?|@expo(nent)?/.*|@expo-google-fonts/.*|react-navigation|@react-navigation/.*|react-native-svg|@reduxjs/toolkit|immer|redux|react-redux)"
+    ],
+    "setupFiles": [
+      "<rootDir>/jest.setup.js"
+    ],
+    "moduleDirectories": [
+      "node_modules",
+      "<rootDir>/node_modules"
+    ]
+  }
+}

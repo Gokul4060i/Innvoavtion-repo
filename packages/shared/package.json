@@ -1,0 +1,10 @@
+{
+  "name": "@brightnest/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Code shared by the Brightnest website (client/) and mobile app (mobile/): API endpoint definitions, response handling, formatting, validation schemas, cart and order rules. No runtime dependencies: RTK and zod are passed in by each app.",
+  "exports": { ".": "./src/index.js" },
+  "main": "./src/index.js",
+  "scripts": { "test": "node --test test/*.test.js" }
+}
