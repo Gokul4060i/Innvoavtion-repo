@@ -23,7 +23,8 @@ if (process.argv.includes('--vercel')) {
   const config = {
     $schema: 'https://openapi.vercel.sh/vercel.json',
     framework: null,
-    installCommand: 'npm ci --prefix client && npm ci --prefix server',
+    // --include=dev: NODE_ENV=production is set for the runtime and would otherwise make npm skip vite.
+    installCommand: 'npm ci --include=dev --prefix client && npm ci --omit=dev --prefix server',
     buildCommand: 'npm run build --prefix client',
     outputDirectory: 'client/dist',
     // Mumbai: put the API next to an Atlas cluster in ap-south-1 (Mumbai).
